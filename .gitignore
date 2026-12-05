@@ -1,0 +1,5 @@
+# What .github/package.sh writes
+dist/
+
+# What a local run leaves behind
+notes.md

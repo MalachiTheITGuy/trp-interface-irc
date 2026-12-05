@@ -6,7 +6,7 @@
   "api": 1,
   "access": "listen",
   "license": "MIT",
-  "repository": "https://github.com/trunk-reporter/trp-interface-irc",
+  "repository": "https://github.com/MalachiTheITGuy/trp-interface-irc",
   "screenshots": [
     {
       "path": "screenshots/irc.png",
